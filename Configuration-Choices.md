@@ -14,7 +14,7 @@ We used Passenger 5.0.26 because it is the current stable of Passenger.
 We used Apache 2.4.7 because it is the current stable of Apache.
 
 ### Why Ruby 2.2.1
-We used Rails 4.2.5.1 because it is the current stable of Rails.
+We used Ruby 2.2.1 because it is the current stable of Ruby.
 
 ### Why Rails 4.2.5.1
 We used Rails 4.2.5.1 because it is the current stable of Rails.
@@ -25,4 +25,5 @@ We used Node.js 5.6 because it is the current stable of Node.js.
 ### Why GnuPG 1.4.16
 We used GnuPG 1.4.16 because it is the current stable of GnuPG 1.4.16.
 
-### Why Haveged
+### Why Haveged 1.9.1
+We used Haveged 1.9.1 because it is the current stable of Haveged.
