@@ -5,4 +5,7 @@ GnuPG utilizes entropy to create keys for the users. This entropy is created by 
 in our initial setup we would receive about 1024 bits of entropy available before we ran the command to create our keys. During the creation of the keys we would receive values such as 48, 20, 8, 0 bits of entropy available and would take over 10 minutes to create on a server or PC. With these values we came to the conclusion that the current performance of creating keys was unacceptable. 
 
 ## How to fix this problem 
-An entropy creator such as a random number generator would work but can lead to creating insecure key since the random numbers are sudo random which can be figured out. To fix this problem we used a program called Haveged. Havenged is a unpredictable random number generator and computes its values by taking the timing it takes for random programs to complete. For more info visit [IRISA] (http://www.irisa.fr/caps/projects/hipsor/misc.php#randdef).
+An entropy creator such as a random number generator would work but can lead to creating insecure key since the random numbers are sudo random which can be figured out. To fix this problem we used a program called **Haveged**. Havenged is a unpredictable random number generator and computes its values by taking the timing it takes for random programs to complete. For more info visit [IRISA] (http://www.irisa.fr/caps/projects/hipsor/misc.php#randdef).
+
+## How did this fix our issue
+Yes it did. Haveged allowed the server to create a 4096 bit rsa key in under 5 seconds and under a second for a 1024 which is more than acceptable for our application. 
