@@ -8,4 +8,4 @@ in our initial setup we would receive about 1024 bits of entropy available befor
 An entropy creator such as a random number generator would work but can lead to creating insecure key since the random numbers are sudo random which can be figured out. To fix this problem we used a program called **Haveged**. Havenged is a unpredictable random number generator and computes its values by taking the timing it takes for random programs to complete. For more info visit [IRISA] (http://www.irisa.fr/caps/projects/hipsor/misc.php#randdef).
 
 ## How did this fix our issue
-Yes it did. Haveged allowed the server to create a 4096 bit rsa key in under 5 seconds and under a second for a 1024 which is more than acceptable for our application. 
+Yes it did. Haveged gave us more entropy then we actually need and now entropy hovers over 1024 and when we create a key it will create more entropy and I have seen values of 4000+.  Haveged made a 1024 bit key be created in under a second and a 4096 bit rsa key in under 5 seconds.
