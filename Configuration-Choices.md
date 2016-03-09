@@ -26,4 +26,4 @@ We used Node.js 5.6 because it is the current stable of Node.js.
 We used GnuPG 1.4.16 because it is the current stable of GnuPG 1.4.16.
 
 ### Why Haveged 1.9.1
-We used Haveged 1.9.1 because it is the current stable of Haveged.
+[This page explains why we use haveged.](https://github.com/HuddleMail/HuddleMail/wiki/Creating-encryption-keys-on-a-headless-server-and-entropy)
