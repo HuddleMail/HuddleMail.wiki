@@ -27,3 +27,4 @@ We used GnuPG 1.4.16 because it is the current stable of GnuPG 1.4.16.
 
 ### Why Haveged 1.9.1
 [This page explains why we use haveged.](https://github.com/HuddleMail/HuddleMail/wiki/Creating-encryption-keys-on-a-headless-server-and-entropy)
+In essence, it generates a strong enough random number to be used to create the pgp keys.
