@@ -1,8 +1,8 @@
-# Why is it taking so long to create my keys?
+## Why is it taking so long to create my keys?
 GnuPG utilizes entropy to create keys for the users. This entropy is created by taking items from the OS and inputs to create randomness. The OS takes inputs from I/O devices which is taken from keyboard and mouse also it makes entropy from processes of the server. With this being a headless server entropy can be at a premium since I/O devices such as mouse and keyboard are not taken in since SSH can't take mouse input and SSH is a passive system which will not take input from the keyboard until it is told to send the command. In development we ran into trouble when sshing and creating even small keys of 1048 the ssh session would time out and we would need to create the keys via the console to prevent time out and to add entropy to the system via keyboard. To see what the available entropy was you can run.
  
      watch -n .5 cat /proc/sys/kernel/random/entropy_avail
 in our initial setup we would receive about 1024 bits of entropy available before we ran the command to create our keys. During the creation of the keys we would receive values such as 48, 20, 8, 0 bits of entropy available and would take over 10 minutes to create on a server or PC. With these values we came to the conclusion that the current performance of creating keys was unacceptable. 
 
 ## How to fix this problem 
-An entropy creator such as a random number generator would work but can lead to creating insecure key since the random numbers are sudo random which can be figured out. To fix this problem we used a program called Haveged. Havenged  
+An entropy creator such as a random number generator would work but can lead to creating insecure key since the random numbers are sudo random which can be figured out. To fix this problem we used a program called Haveged. Havenged is a unpredictable random number generator and computes its values by taking the timing it takes for random programs to complete. For more info visit [IRISA] (http://www.irisa.fr/caps/projects/hipsor/misc.php#randdef).
