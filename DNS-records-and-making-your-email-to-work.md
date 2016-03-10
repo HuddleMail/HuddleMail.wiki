@@ -1,1 +1,1 @@
-https://www.dropbox.com/s/m8h2ooz2wb3wqib/Capture.jpg?dl=0
+https://www.dropbox.com/s/6wd69xn93ex14c3/dns%20records.JPG?dl=0
