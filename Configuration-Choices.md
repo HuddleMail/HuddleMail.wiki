@@ -1,8 +1,17 @@
 ### Why Ubuntu 14.04 LTS:
 We picked Ubuntu 14.04 since it is one of the most supported Linux operating systems and will be mostly up to date. Upgrading to the newest LTS should be simple with little to no extra effort.
 
-### Why Postfix 2.11.0:
-We used Postfix 2.11.0 because it is the current stable of Postfix of SMPT. Also it seemed like it was the better choice because of the available resources for development because before this project we had no knowledge of any other SMPT service. The basic default choice of "Internet Site" and follow the instructions. The /etc/postfix/main.cf file will need to be changed?
+### Why Postfix 2.11.0 and config changes:
+We used Postfix 2.11.0 because it is the current stable of Postfix of SMPT. Also it seemed like it was the better choice because of the available resources for development because before this project we had no knowledge of any other SMPT service. The basic default choice of "Internet Site" and follow the instructions. The /etc/postfix/main.cf file will need to be edited to make the program work.`-o content_filter=huddlemail:` needs to be added under 
+`smtp      inet  n       -       -       -       -       smtpd` so your code config should look like this
+
+    smtp      inet  n       -       -       -       -       smtpd
+    -o content_filter=myapp_filter:`
+
+also at the end of the file add
+
+    huddlemail unix -     n       n       -       -       pipe
+    flags=Xhq user=mailer argv=/usr/bin/ruby /home/mail/HuddleMail/scripts/encrypte$
 
 ### Why SQLite3.8.2:
 We used SQLite3.8.2 because it is the current stable of SQLite. SQLite was used because it allowed for easy development and backup since the entire DB is stored in one file which also increase speed.
