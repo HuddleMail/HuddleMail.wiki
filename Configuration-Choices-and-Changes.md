@@ -17,7 +17,7 @@ also at the end of the file add
 We used SQLite3.8.2 because it is the current stable of SQLite. SQLite was used because it allowed for easy development and backup since the entire DB is stored in one file which also increase speed.
 
 ### Why Passenger 5.0.26:
-We used Passenger 5.0.26 because it is the current stable of Passenger. Passenger was used since it was the most updated and maintained ROR production web-server and the easy of integration to Apache is easy.
+We used Passenger 5.0.26 because it is the current stable of Passenger. Passenger was used since it was the most updated and maintained ROR production web-server and the easy of integration to Apache.
 
 ### Why Apache 2.4.7
 We used Apache 2.4.7 because it is the current stable of Apache. Apache 2.4.7 was used since this is the last version of Apache that Ubuntu supported with apt-get. Apache was also picked because of the previous experience with Apache. To make the site use SSL we created a ssl and non ssl .conf file and added 
@@ -26,10 +26,10 @@ We used Apache 2.4.7 because it is the current stable of Apache. Apache 2.4.7 wa
 to the non-ssl.conf file
 
 ### Why Ruby 2.2.1
-We used Ruby 2.2.1 because it is a recent enough version of Ruby.
+We used Ruby 2.2.1 because it is a recent enough version of Ruby. And was a requirement for the project by our customer. 
 
 ### Why Rails 4.2.5.1
-We used Rails 4.2.5.1 because it is the current stable of Rails.
+We used Rails 4.2.5.1 because it is the current stable of Rails and was a requirement for the project by our customer.
 
 ### Why Node.js 5.6
 We used Node.js 5.6 because it is the one that Ruby on Rails uses and therefore would be compatible.
