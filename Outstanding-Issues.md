@@ -16,4 +16,8 @@
 
 * If a recipient is added with blank public key, the distribution group page reloads without adding the recipient; however, no reason is provided to the user.
 
-* Duplicate recipient emails are allowed in distribution group.
+* Duplicate recipient emails are allowed in distribution groups.
+
+* A distribution group can not have its recipients removed by the creating user.
+
+* When a recipient is removed from a distribution group (Destroyed), the user receives a confirmation that 'Distribution Group was successfully destroyed'; however, the confirmation message does not specify which distribution group.
