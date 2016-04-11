@@ -1,4 +1,4 @@
-* When creating a new dist* ribution group, there is ambiguity whether a user should enter a full email address or just the local part. E.g. chadtest1 vs chadtest1@huddlemail.xyz
+* When creating a new distribution group, there is ambiguity whether a user should enter a full email address or just the local part. E.g. chadtest1 vs chadtest1@huddlemail.xyz
 
 * When submitting a new distribution group with the distribution group name left blank, the error message should be distinct from the label: Enter distribution group name.
 
